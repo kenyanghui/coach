@@ -63,7 +63,7 @@ export default function Workshops() {
                     </div>
                   </div>
                   <div className="flex flex-wrap items-center gap-3 mt-6">
-                    <Link to={`/workshops/${w.id}`} className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#1d1d1f] text-white text-[14px] font-semibold hover:bg-[#e14e15] transition-colors">
+                    <Link to={w.link} className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#1d1d1f] text-white text-[14px] font-semibold hover:bg-[#e14e15] transition-colors">
                       进入量工坊 · 自助跟做手册 →
                     </Link>
                     {st.label === '报名中' && w.signupUrl && (

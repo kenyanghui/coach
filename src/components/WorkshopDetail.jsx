@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Link, useParams, Navigate } from 'react-router-dom'
+import { Link, Navigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { COMPLIANCE, SITE } from '../data/site'
 import workshops from '../data/workshops'
@@ -72,10 +72,9 @@ function Step({ sec, color, done, onToggle }) {
   )
 }
 
-export default function WorkshopDetail() {
-  const { id } = useParams()
-  const w = workshops.find((x) => x.id === id)
-  const g = GUIDES[id]
+export default function WorkshopDetail({ wsId }) {
+  const w = workshops.find((x) => x.id === wsId)
+  const g = GUIDES[wsId]
   const storageKey = `coach-ws-done-${id}`
 
   const [done, setDone] = useState({})
