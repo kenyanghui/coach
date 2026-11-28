@@ -18,7 +18,7 @@ export const navLinks = [
   { path: '/skills', label: '量技能' },
   { path: '/experts', label: '量专家' },
   { path: '/appstory', label: '量实证' },
-  { path: '/workshops', label: '工作坊' },
+  { path: '/workshops', label: '量工坊' },
   { path: '/coai', label: '共拆AI' },
   { path: '/about', label: '关于' },
 ]

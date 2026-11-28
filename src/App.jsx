@@ -11,6 +11,7 @@ import Skills from './pages/Skills'
 import Experts from './pages/Experts'
 import Appstory from './pages/Appstory'
 import Workshops from './pages/Workshops'
+import WorkshopDetail from './pages/WorkshopDetail'
 import Coai from './pages/Coai'
 import About from './pages/About'
 
@@ -30,6 +31,7 @@ function App() {
           <Route path="/experts" element={<Experts />} />
           <Route path="/appstory" element={<Appstory />} />
           <Route path="/workshops" element={<Workshops />} />
+          <Route path="/workshops/:id" element={<WorkshopDetail />} />
           <Route path="/coai" element={<Coai />} />
           <Route path="/about" element={<About />} />
           <Route path="*" element={<Home />} />

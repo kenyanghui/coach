@@ -19,10 +19,10 @@ function statusOf(w) {
 export default function Workshops() {
   return (
     <div className="max-w-6xl mx-auto px-4 pt-28 pb-16">
-      <div className="eyebrow">量系列 · WorkBuddy 证券版实训主线</div>
-      <h1 className="headline text-[32px] md:text-[40px] mt-2 mb-4">四场工作坊</h1>
+      <div className="eyebrow">量工坊 · WorkBuddy 证券版实训主线</div>
+      <h1 className="headline text-[32px] md:text-[40px] mt-2 mb-4">四场量工坊 · 每场都能自助做完</h1>
       <p className="text-[16px] text-[#6e6e73] leading-relaxed max-w-2xl mb-12">
-        以 WorkBuddy 证券版为实训主线，四场走完「看数据—做研究—管组合—沉淀技能」完整链路；直播 + 录播，每场都配当堂可带走的产出。
+        以 WorkBuddy 证券版为实训主线，四场走完「看数据—做研究—管组合—沉淀技能」完整链路。每场都配一份自助跟做手册：没有讲师也能做完，每一步都有「检查点」和「卡住怎么办」，做完的勾选自动保存。
       </p>
       <div className="grid gap-6">
         {workshops.map((w, i) => {
@@ -62,9 +62,14 @@ export default function Workshops() {
                       </ul>
                     </div>
                   </div>
-                  {st.label === '报名中' && w.signupUrl && (
-                    <a href={w.signupUrl} className="btn-primary inline-block mt-5">报名本场</a>
-                  )}
+                  <div className="flex flex-wrap items-center gap-3 mt-6">
+                    <Link to={`/workshops/${w.id}`} className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#1d1d1f] text-white text-[14px] font-semibold hover:bg-[#e14e15] transition-colors">
+                      进入量工坊 · 自助跟做手册 →
+                    </Link>
+                    {st.label === '报名中' && w.signupUrl && (
+                      <a href={w.signupUrl} className="btn-primary inline-block">报名本场</a>
+                    )}
+                  </div>
                 </div>
               </div>
             </motion.div>
