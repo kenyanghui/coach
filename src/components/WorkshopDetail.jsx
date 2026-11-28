@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useMemo, useState } from 'react'
 import { Link, Navigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { COMPLIANCE, SITE } from '../data/site'
@@ -75,12 +75,11 @@ function Step({ sec, color, done, onToggle }) {
 export default function WorkshopDetail({ wsId }) {
   const w = workshops.find((x) => x.id === wsId)
   const g = GUIDES[wsId]
-  const storageKey = `coach-ws-done-${id}`
+  const storageKey = `coach-ws-done-${wsId}`
 
-  const [done, setDone] = useState({})
-  useEffect(() => {
-    try { setDone(JSON.parse(localStorage.getItem(storageKey) || '{}')) } catch { setDone({}) }
-  }, [storageKey])
+  const [done, setDone] = useState(() => {
+    try { return JSON.parse(localStorage.getItem(storageKey) || '{}') } catch { return {} }
+  })
 
   const total = useMemo(() => g ? g.steps.reduce((a, s) => a + s.items.length, 0) : 0, [g])
   const doneCount = Object.values(done).filter(Boolean).length
@@ -90,9 +89,9 @@ export default function WorkshopDetail({ wsId }) {
   const toggle = (key) => {
     const next = { ...done, [key]: !done[key] }
     setDone(next)
-    try { localStorage.setItem(storageKey, JSON.stringify(next)) } catch {}
+    try { localStorage.setItem(storageKey, JSON.stringify(next)) } catch { /* storage unavailable: progress just won't persist */ }
   }
-  const reset = () => { setDone({}); try { localStorage.removeItem(storageKey) } catch {} }
+  const reset = () => { setDone({}); try { localStorage.removeItem(storageKey) } catch { /* ignore */ } }
 
   const pct = total ? Math.round((doneCount / total) * 100) : 0
   const color = g.color
@@ -224,7 +223,7 @@ export default function WorkshopDetail({ wsId }) {
         </div>
 
         {/* steps */}
-        {g.steps.map((sec, i) => <Step key={sec.n} sec={sec} color={color} done={done} onToggle={toggle} />)}
+        {g.steps.map((sec) => <Step key={sec.n} sec={sec} color={color} done={done} onToggle={toggle} />)}
 
         {/* prompts */}
         <motion.div {...fade(0)} id="prompts" className="apple-card p-7 mb-6 scroll-mt-20">
