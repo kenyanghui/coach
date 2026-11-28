@@ -50,6 +50,7 @@ export const GUIDES = {
     prep: COMMON_PREP,
     steps: [
       {
+        n: 0,
         sec: '第 0 步 · 开工前 10 分钟', goal: '确认账号、找到证券工作台', mins: 10,
         items: [
           { n: 1, t: '登录 WorkBuddy，进证券工作台', how: 'workbuddy.cn 登录 → 左侧「工作台」→「证券」；看到 agent_markets_* 开头的工具列表即对', cp: '工具列表里能找到 agent_markets_build_overview', fix: '看不到证券工作台：先在「设置 → 能力」里开启证券版（免费）；还没开放的话群里 @老师开权限' },
@@ -58,6 +59,7 @@ export const GUIDES = {
         ],
       },
       {
+        n: 1,
         sec: '第 1 节 · 看：市场全景快照', goal: '跑通一次市场全景，拿到第一份快照', mins: 50,
         items: [
           { n: 1, t: '先问它「你会什么」', how: '复制下方「提示词 ①」发给 WorkBuddy', cp: '返回一段能力清单，里面提到 market / overview / event 之类的词', fix: '没反应或报错：把报错原话发回去，说「请修好后继续」' },
@@ -68,6 +70,7 @@ export const GUIDES = {
         ],
       },
       {
+        n: 2,
         sec: '第 2 节 · 查：事件调查', goal: '拆一条真实新闻，做出调查记录', mins: 55,
         items: [
           { n: 1, t: '选一条今天的财经新闻', how: '任意财经 App 头条挑一条和你自选股相关的', cp: '复制了新闻标题和链接', fix: '找不到相关的：就拆「今天涨跌停最多的是什么板块」' },
@@ -78,6 +81,7 @@ export const GUIDES = {
         ],
       },
       {
+        n: 3,
         sec: '第 3 节 · 连：数据源连通检查', goal: '五个事件 provider 逐个握手，填完清单', mins: 40,
         items: [
           { n: 1, t: '问它接了哪些源', how: '复制「提示词 ⑥」', cp: '返回 provider 列表（tushare / eia / fred / official_discovery / industry_discovery）', fix: '只返回部分：正常，权限不同数量不同，有几个填几个' },
@@ -141,6 +145,7 @@ export const GUIDES = {
     prep: COMMON_PREP,
     steps: [
       {
+        n: 0,
         sec: '第 0 步 · 开工前 10 分钟', goal: '选定研究对象', mins: 10,
         items: [
           { n: 1, t: '登录并进证券工作台', how: '同 W1，确认能看到 agent_equities_research / agent_sectors_research', cp: '两个工具都在列表里', fix: '看不到：设置里开证券版，或群里 @老师' },
@@ -149,6 +154,7 @@ export const GUIDES = {
         ],
       },
       {
+        n: 1,
         sec: '第 1 节 · 因子研究', goal: '把直觉写成假设，跑一次检验', mins: 50,
         items: [
           { n: 1, t: '把理由翻译成因子', how: '复制「提示词 ①」，把你的理由填进去', cp: '返回一个可量化的因子描述（如「近 20 日涨幅前 10%」）', fix: '翻译不了：追问「给我三个能把这句话量化的方法，选最简单的」' },
@@ -158,6 +164,7 @@ export const GUIDES = {
         ],
       },
       {
+        n: 2,
         sec: '第 2 节 · 个股研究卡', goal: '跑出一张有个股全貌的研究卡', mins: 55,
         items: [
           { n: 1, t: '发起个股研究', how: '复制「提示词 ③」，填代码', cp: '返回：基本面（营收/利润/ROE）、资金面（主力/北向）、估值（PE/PB 分位）、风险点、近期公告', fix: '某一块缺失：追问「补上【资金面】，用最近一个季度数据」' },
@@ -168,6 +175,7 @@ export const GUIDES = {
         ],
       },
       {
+        n: 3,
         sec: '第 3 节 · 行业卡 + 事件检验', goal: '行业卡一张 + 1-5-10 日检验表一张', mins: 40,
         items: [
           { n: 1, t: '发起行业研究', how: '复制「提示词 ⑥」', cp: '返回：景气度、政策、格局、龙头、与大盘的相对强弱', fix: '太泛：追问「聚焦【子行业】，给最近一个季度的具体数据」' },
@@ -231,6 +239,7 @@ export const GUIDES = {
     prep: COMMON_PREP,
     steps: [
       {
+        n: 0,
         sec: '第 0 步 · 开工前 10 分钟', goal: '把真实持仓写成一张表', mins: 10,
         items: [
           { n: 1, t: '登录并确认组合工具', how: '证券工作台里能看到 agent_folio_* 和 portfolio_order_preflight', cp: '三个工具都在', fix: '看不到：设置开证券版，或群里 @老师' },
@@ -239,6 +248,7 @@ export const GUIDES = {
         ],
       },
       {
+        n: 1,
         sec: '第 1 节 · 策略回测', goal: '把调仓想法跑一次真实约束下的回测', mins: 50,
         items: [
           { n: 1, t: '把想法写成规则', how: '复制「提示词 ①」', cp: '返回一套明确规则（何时买、买什么、买多少、何时卖）', fix: '规则含糊：追问「给我可执行的伪代码」' },
@@ -248,6 +258,7 @@ export const GUIDES = {
         ],
       },
       {
+        n: 2,
         sec: '第 2 节 · 组合体检', goal: '拿到一份你的持仓风险报告', mins: 55,
         items: [
           { n: 1, t: '发起风险报告', how: '复制「提示词 ③」，贴持仓表', cp: '返回：集中度（前五大权重）、行业暴露、近 20 日最大回撤/波动率、单票流动性、相关系数矩阵', fix: '某项缺失：单独追问那一项' },
@@ -257,6 +268,7 @@ export const GUIDES = {
         ],
       },
       {
+        n: 3,
         sec: '第 3 节 · 调仓草案 + 下单预检', goal: '一版草案 + 一次预检 + 一条复盘', mins: 40,
         items: [
           { n: 1, t: '生成调仓草案', how: '复制「提示词 ④」', cp: '返回：每条调仓建议含「方向 / 标的 / 比例 / 理由 / 优先级」', fix: '建议太激进：追问「每只调整不超过当前仓位的 20%，给我温和版」' },
@@ -321,6 +333,7 @@ export const GUIDES = {
     ],
     steps: [
       {
+        n: 0,
         sec: '第 0 步 · 开工前 10 分钟', goal: '确认技能工具在', mins: 10,
         items: [
           { n: 1, t: '确认工具', how: '证券工作台里能看到 skill_manage / skills_list / skill_view / write_session_file', cp: '四个工具都在', fix: '看不到：设置开证券版，或群里 @老师' },
@@ -329,6 +342,7 @@ export const GUIDES = {
         ],
       },
       {
+        n: 1,
         sec: '第 1 节 · 盘点流程', goal: '把前三场的步骤画成一张流程图', mins: 50,
         items: [
           { n: 1, t: '列步骤', how: '复制「提示词 ①」，让它帮你回忆 W1–W3 用过的工具', cp: '得到一张步骤清单（≥8 步）', fix: '记不清：翻 W1–W3 手册的「第 1–3 节」标题照抄' },
@@ -338,6 +352,7 @@ export const GUIDES = {
         ],
       },
       {
+        n: 2,
         sec: '第 2 节 · 封装技能', goal: '一条以你命名的技能，跑通一次', mins: 55,
         items: [
           { n: 1, t: '写技能说明', how: '复制「提示词 ②」，填技能名和流程', cp: '返回一份技能描述（SKILL.md 风格）：名称、用途、步骤、每步用的工具', fix: '描述太长：追问「压到 300 字以内，只保留步骤和工具」' },
@@ -348,6 +363,7 @@ export const GUIDES = {
         ],
       },
       {
+        n: 3,
         sec: '第 3 节 · 挂定时 + 30 天计划', goal: '定时任务一个 + 互测一次 + 计划一份', mins: 40,
         items: [
           { n: 1, t: '设定时', how: '复制「提示词 ⑦」，建议工作日 08:30', cp: '返回定时任务创建成功，含下次运行时间', fix: '定时能力没开放：先做「手动每天一句话调用」，能力开放后再挂' },
