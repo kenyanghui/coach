@@ -15,6 +15,7 @@ import Workshop1 from './pages/Workshop1'
 import Workshop2 from './pages/Workshop2'
 import Workshop3 from './pages/Workshop3'
 import Workshop4 from './pages/Workshop4'
+import Workshop5 from './pages/Workshop5'
 import Coai from './pages/Coai'
 import About from './pages/About'
 
@@ -38,6 +39,7 @@ function App() {
           <Route path="/workshop2" element={<Workshop2 />} />
           <Route path="/workshop3" element={<Workshop3 />} />
           <Route path="/workshop4" element={<Workshop4 />} />
+          <Route path="/workshop5" element={<Workshop5 />} />
           <Route path="/coai" element={<Coai />} />
           <Route path="/about" element={<About />} />
           <Route path="*" element={<Home />} />

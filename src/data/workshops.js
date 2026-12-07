@@ -70,5 +70,23 @@ export default [
     who: ['上完前三场想把流程自动化的学员', '想搭建个人投资系统的认真投资者'],
     link: '/workshop4',
     guide: ''
+  },
+  {
+    id: 'w5-skill-expert-mobile',
+    no: 'W5',
+    title: '技能 · 专家团 · AI 定制手机',
+    short: '随身系统 · 装配',
+    tools: ['WorkBuddy', 'skills_list / skill_view / skill_manage', '万丰 App'],
+    dateISO: '',
+    dateEndISO: '',
+    signupUrl: '',
+    date: '时间待定',
+    location: '广州 · 线上同步（拟定）',
+    fee: '拟定非会员 39 元 · 会员免费（含实训材料）',
+    summary: '盘点技能、配一位策略域主心骨专家、组 3 人专家团会诊持仓，再把这一切装进你的 AI 定制手机。',
+    outcomes: ['我的技能清单', '专属专家团 + 一份会诊纪要', '装进手机的随身投资终端'],
+    who: ['上完前四场想把系统带在身上的学员', '离开电脑就断研究的投资者'],
+    link: '/workshop5',
+    guide: ''
   }
 ]
