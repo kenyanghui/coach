@@ -297,7 +297,7 @@ export default function WorkshopDetail({ wsId }) {
 
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
           <p className="text-[12px] text-[#86868b]">{COMPLIANCE}</p>
-          <Link to="/workshops" className="text-[13px] font-semibold text-[#e14e15] hover:text-[#1d1d1f] transition-colors">← 回五场量工坊</Link>
+          <Link to="/workshops" className="text-[13px] font-semibold text-[#e14e15] hover:text-[#1d1d1f] transition-colors">← 回九场量工坊</Link>
         </div>
       </div>
     </div>

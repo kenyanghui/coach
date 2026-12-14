@@ -15,6 +15,10 @@
   <url><loc>https://coach.aibay.asia/workshop3</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://coach.aibay.asia/workshop4</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://coach.aibay.asia/workshop5</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://coach.aibay.asia/workshop6</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://coach.aibay.asia/workshop7</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://coach.aibay.asia/workshop8</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://coach.aibay.asia/workshop9</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://coach.aibay.asia/coai</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://coach.aibay.asia/about</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 </urlset>
